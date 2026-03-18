@@ -1,0 +1,44 @@
+# ==========================================
+# .gitignore dla projektów C# / Avalonia UI
+# ==========================================
+
+# 1. Foldery kompilacji (Kluczowe do zignorowania!)
+[Bb]in/
+[Oo]bj/
+
+# 2. Pliki konfiguracyjne środowiska JetBrains Rider
+.idea/*
+*.sln.iml
+
+# 3. Pliki konfiguracyjne środowiska Visual Studio
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# 4. Pliki konfiguracyjne Visual Studio Code
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+
+# 5. Narzędzia testowe i pokrycie kodu
+TestResults/
+*.coverage
+*.coveragexml
+
+# 6. Pliki systemowe (Windows / macOS)
+.DS_Store
+.AppleDouble
+.LSOverride
+Thumbs.db
+ehthumbs.db
+$RECYCLE.BIN/
+
+# 7. Różne pliki tymczasowe i logi
+*.log
+*.cache
+*.tmp
+*.bak
