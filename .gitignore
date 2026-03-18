@@ -42,3 +42,10 @@ $RECYCLE.BIN/
 *.cache
 *.tmp
 *.bak
+
+# 8. Pliki systemowe (Linux / KDE / GNOME)
+.directory
+.Trash-*
+*~
+.fuse_hidden*
+.nfs*
